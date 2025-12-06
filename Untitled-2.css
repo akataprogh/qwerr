@@ -1,0 +1,120 @@
+ *{
+
+ margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "poppins", sans-serif;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: rgba(38, 16, 73, 0.774);;
+}
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 350px;
+    background: rgba(255, 255, 255, 0.3);
+    padding: 50px;
+    border-radius: 20px;
+    position: relative;
+}
+.title{
+    font-size: 28px;
+    color: aqua;
+    font-weight: 600;
+    letter-spacing:0.3px;
+    position: relative;
+    text-align: center;
+}
+.message,
+.signinn {
+   color: #fff;
+   font-size: 14px;
+   text-align: center;
+}
+.signinn a{
+    color: aqua;
+    text-decoration: none;
+    transition: 0.3s;
+} 
+.signinn a:hover{
+    color:rgb(71, 202, 136)
+}
+p{
+    color: #fff;
+    text-align: center;
+}
+a{
+    text-align: center;
+    color: aqua;
+}
+.form-group{
+    display: flex;
+    width: 100%;
+    grid-area: 6px;
+}
+.form label{
+    position: relative;
+}
+.form label input{
+    width: 100%;
+    padding: 10px 10px 20px 10px ;
+    outline: none;
+    border: none;
+    border-radius: 20px;
+}
+.form label input + span{
+    position: absolute;
+    left: 10px;
+    top: 15px;
+    color: rgb(46, 41, 41);
+    font-size: 15px;
+    cursor: text;
+    transition: 0.3s ease;
+}
+.form label input:placeholder-shown + span{
+    top: 15px;
+    font-size: 0.9em;
+}
+.form label input:focus + span,
+.form label input:valid + span{
+    top: 30px;
+    font-size: 0.5em;
+    font-weight: 600;
+}
+.form label input:valid + span {
+    color: aqua;
+}
+button{
+    border: none;
+    outline: none;
+    background: rgb(24, 148, 96);
+    border-radius: 20px;
+    color: #fff;
+    font-size: 17px;
+    transform: 0.3s ease;
+    cursor: pointer;
+    width: 100%;
+    padding: 10px 10px 10px 10px ;
+}
+
+.submit{
+    border: none;
+    outline: none;
+    background: rgb(24, 148, 96);
+    border-radius: 20px;
+    color: #fff;
+    font-size: 17px;
+    transform: 0.3s ease;
+    cursor: pointer;
+    width: 100%;
+    padding: 10px 10px 10px 10px ;
+}
+.submit:hover{
+    background-color: aqua;
+    transition: 0.3s;
+}
